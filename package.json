@@ -1,0 +1,21 @@
+{
+  "name": "baranidharan-ai-os-portfolio",
+  "version": "1.0.0",
+  "description": "Futuristic AI Operating System themed personal portfolio of Baranidharan S.",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server -p 3000",
+    "dev": "http-server -p 3000"
+  },
+  "keywords": [
+    "portfolio",
+    "ai-os",
+    "futuristic",
+    "vanilla-js"
+  ],
+  "author": "Baranidharan S",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

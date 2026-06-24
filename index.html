@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baranidharan S | AI Full Stack Developer</title>
+  <meta name="description" content="Personal portfolio of Baranidharan S, AI Full Stack Developer. Clean, premium developer profile featuring an interactive AI robot assistant, speech synthesis, and modern project showcases.">
+  <meta name="keywords" content="Baranidharan S, AI Developer, Full Stack Developer, Portfolio, Web Developer, Web Design, UI/UX, Gemini API, React">
+  <meta name="author" content="Baranidharan S">
+  
+  <!-- Preconnect and Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+  <!-- Custom Cursor Elements -->
+  <div id="custom-cursor"></div>
+  <div id="cursor-spotlight"></div>
+
+  <!-- Background Particle Canvas -->
+  <canvas id="particle-canvas"></canvas>
+  <div class="glow-orb" id="orb-1"></div>
+  <div class="glow-orb" id="orb-2"></div>
+  <div class="glow-orb" id="orb-3"></div>
+
+  <!-- Sticky Navbar -->
+  <header id="os-navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" id="nav-logo">
+        Barani<span class="accent-text">dharan.</span>
+      </a>
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#tools" class="nav-link">Tools</a>
+        <a href="#certificates" class="nav-link">Certificates</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-system-tray">
+        <button class="tray-btn theme-toggle" id="theme-toggle-btn" aria-label="Toggle Theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-hire-me magnetic-effect">Hire Me</a>
+      </div>
+      <button class="menu-toggle" id="menu-toggle-btn" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="scroll-progress-container">
+      <div class="scroll-progress-bar" id="scroll-progress"></div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Overlay (Right-side slide drawer) -->
+  <div class="mobile-nav-overlay" id="mobile-nav">
+    <nav class="mobile-menu">
+      <a href="#home" class="mobile-link">Home</a>
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#skills" class="mobile-link">Skills</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#tools" class="mobile-link">Tools</a>
+      <a href="#certificates" class="mobile-link">Certificates</a>
+      <a href="#experience" class="mobile-link">Experience</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+      <a href="#contact" class="btn btn-primary mobile-hire-btn">Hire Me</a>
+    </nav>
+  </div>
+
+  <main class="os-desktop">
+    <!-- HERO SECTION -->
+    <section id="home" class="section hero-section">
+      <div class="section-container hero-container">
+        <div class="hero-content">
+          <h2 class="hero-greet fade-up-init">Hello, I'm</h2>
+          <h1 class="hero-title fade-up-init">Baranidharan S</h1>
+          <h3 class="hero-subtitle fade-up-init">
+            <span class="static-text">AI Full Stack Developer | </span>
+            <span class="typed-text" id="typed-text"></span><span class="typed-cursor">|</span>
+          </h3>
+          <p class="hero-description fade-up-init">
+            Building Intelligent Digital Experiences with AI and Modern Web Technologies. Developing production-ready, highly interactive applications with next-generation architectural stacks.
+          </p>
+          <div class="hero-ctas fade-up-init">
+            <a href="#contact" class="btn btn-primary magnetic-effect ripple-effect">Hire Me</a>
+            <a href="resume.txt" download="Baranidharan_S_Resume.txt" class="btn btn-secondary magnetic-effect ripple-effect" id="download-resume-btn">Download Resume</a>
+          </div>
+          <div class="hero-socials fade-up-init">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn magnetic-effect" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn magnetic-effect" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section about-section">
+      <div class="section-container">
+        <h2 class="section-title slide-left-init">About Me</h2>
+        <div class="about-grid">
+          <!-- Robot Card Column -->
+          <div class="robot-column fade-up-init">
+            <div class="robot-card" id="robot-card">
+              <div class="robot-card-header">
+                <span class="status-indicator online pulsing"></span>
+                <span class="robot-status-text">AI Portfolio Assistant</span>
+              </div>
+              <div class="robot-visual-area">
+                <!-- SVG Cute Robot -->
+                <svg id="cute-robot-svg" viewBox="0 0 200 200" width="160" height="160">
+                  <defs>
+                    <linearGradient id="robot-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#E8B16A" />
+                      <stop offset="100%" stop-color="#123D46" />
+                    </linearGradient>
+                    <filter id="robot-glow" x="-20%" y="-20%" width="140%" height="140%">
+                      <feGaussianBlur stdDeviation="5" result="blur" />
+                      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                    </filter>
+                  </defs>
+                  <!-- Floating Hover Ring base -->
+                  <ellipse cx="100" cy="175" rx="35" ry="8" fill="rgba(0,0,0,0.15)" class="robot-shadow-ellipse" />
+                  
+                  <!-- Main Body/Thruster -->
+                  <path d="M75,130 C75,130 100,165 125,130 C125,115 115,100 100,100 C85,100 75,115 75,130 Z" fill="#123D46" stroke="#E6D5BF" stroke-width="3" />
+                  <ellipse cx="100" cy="140" rx="12" ry="5" fill="#E8B16A" class="robot-thruster" />
+                  
+                  <!-- Floating Neck/Joint -->
+                  <rect x="94" y="90" width="12" height="15" rx="4" fill="#E6D5BF" />
+                  
+                  <!-- Robot Head -->
+                  <rect x="60" y="45" width="80" height="50" rx="20" fill="#123D46" stroke="#E6D5BF" stroke-width="3" id="robot-head-shape" />
+                  
+                  <!-- Robot Screen Face -->
+                  <rect x="68" y="52" width="64" height="36" rx="12" fill="#153B46" />
+                  
+                  <!-- Robot Eyes -->
+                  <circle cx="85" cy="70" r="5" fill="#E8B16A" class="robot-eye eye-left" />
+                  <circle cx="115" cy="70" r="5" fill="#E8B16A" class="robot-eye eye-right" />
+                  <path d="M82,75 Q85,73 88,75" stroke="#E8B16A" stroke-width="1.5" fill="none" class="eye-brow-left" />
+                  <path d="M112,75 Q115,73 118,75" stroke="#E8B16A" stroke-width="1.5" fill="none" class="eye-brow-right" />
+                  
+                  <!-- Robot Antenna -->
+                  <line x1="100" y1="45" x2="100" y2="28" stroke="#E6D5BF" stroke-width="3" />
+                  <circle cx="100" cy="24" r="5" fill="#E8B16A" class="robot-antenna-tip" />
+                  
+                  <!-- Soundwave graph simulator -->
+                  <path id="robot-sound-graph" d="M 70 82 Q 85 82 100 82 T 130 82" stroke="#E8B16A" stroke-width="1.5" fill="none" style="opacity:0.3; transition: all 0.3s;" />
+                </svg>
+                
+                <div class="speech-bubble-container" id="speech-bubble">
+                  <div class="speech-text" id="speech-text">Hover or click to speak.</div>
+                </div>
+              </div>
+              <div class="robot-card-footer">
+                <span class="hover-hint-text">Hover or click to activate</span>
+                <div class="voice-controls">
+                  <button class="voice-btn" id="voice-mute-toggle" aria-label="Toggle Speech System">
+                    <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Bio Column -->
+          <div class="bio-column slide-right-init">
+            <div class="glass-panel about-panel">
+              <div class="panel-header">
+                <span class="panel-tag">Profile Summary</span>
+              </div>
+              <div class="panel-body">
+                <h3>AI Full Stack Developer</h3>
+                <p>
+                  Baranidharan S is an innovative AI Full Stack Developer specializing in building scalable web architectures, modern visual user interfaces, and custom machine learning system integrations.
+                </p>
+                <p>
+                  Leveraging a deep understanding of frontend aesthetics (glassmorphism, interactive animations) and backend scalability, Baranidharan crafts solutions that stand at the intersection of AI modeling and robust full-stack production systems.
+                </p>
+                <div class="system-stats-grid">
+                  <div class="sys-stat-item">
+                    <span class="sys-stat-label">DESIGN CORE</span>
+                    <span class="sys-stat-val">Clean, Responsive UX</span>
+                  </div>
+                  <div class="sys-stat-item">
+                    <span class="sys-stat-label">PRIMARY STACK</span>
+                    <span class="sys-stat-val">JS, Node, Cloudflare, AI APIs</span>
+                  </div>
+                  <div class="sys-stat-item">
+                    <span class="sys-stat-label">CORE MISSION</span>
+                    <span class="sys-stat-val">Scale AI UX Products</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section skills-section">
+      <div class="section-container">
+        <h2 class="section-title slide-left-init">Skills & Capabilities</h2>
+        <div class="skills-grid">
+          <!-- Languages Card -->
+          <div class="glass-panel skill-card fade-up-init">
+            <div class="panel-header">
+              <span class="panel-tag">Languages</span>
+            </div>
+            <div class="panel-body">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">HTML5</span>
+                  <span class="skill-percent">95%</span>
+                </div>
+                <div class="skill-progress-outer">
+                  <div class="skill-progress-inner" data-progress="95%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">CSS3 (Grid/Flex)</span>
+                  <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-progress-outer">
+                  <div class="skill-progress-inner" data-progress="90%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">JavaScript (ES6+)</span>
+                  <span class="skill-percent">95%</span>
+                </div>
+                <div class="skill-progress-outer">
+                  <div class="skill-progress-inner" data-progress="95%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Java</span>
+                  <span class="skill-percent">80%</span>
+                </div>
+                <div class="skill-progress-outer">
+                  <div class="skill-progress-inner" data-progress="80%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">C Programming</span>
+                  <span class="skill-percent">75%</span>
+                </div>
+                <div class="skill-progress-outer">
+                  <div class="skill-progress-inner" data-progress="75%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Technologies Card -->
+          <div class="glass-panel skill-card fade-up-init">
+            <div class="panel-header">
+              <span class="panel-tag">Technologies</span>
+            </div>
+            <div class="panel-body">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">React</span>
+                  <span class="skill-percent">88%</span>
+                </div>
+                <div class="skill-progress-outer">
+                  <div class="skill-progress-inner" data-progress="88%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Node.js</span>
+                  <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-progress-outer">
+                  <div class="skill-progress-inner" data-progress="90%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Express</span>
+                  <span class="skill-percent">88%</span>
+                </div>
+                <div class="skill-progress-outer">
+                  <div class="skill-progress-inner" data-progress="88%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">MongoDB</span>
+                  <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-progress-outer">
+                  <div class="skill-progress-inner" data-progress="85%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Docker</span>
+                  <span class="skill-percent">78%</span>
+                </div>
+                <div class="skill-progress-outer">
+                  <div class="skill-progress-inner" data-progress="78%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Git & GitHub</span>
+                  <span class="skill-percent">92%</span>
+                </div>
+                <div class="skill-progress-outer">
+                  <div class="skill-progress-inner" data-progress="92%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI & Integration -->
+          <div class="glass-panel skill-card fade-up-init">
+            <div class="panel-header">
+              <span class="panel-tag">Artificial Intelligence</span>
+            </div>
+            <div class="panel-body">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Gemini API</span>
+                  <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-progress-outer">
+                  <div class="skill-progress-inner" data-progress="90%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">OpenAI API</span>
+                  <span class="skill-percent">88%</span>
+                </div>
+                <div class="skill-progress-outer">
+                  <div class="skill-progress-inner" data-progress="88%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Prompt Engineering</span>
+                  <span class="skill-percent">95%</span>
+                </div>
+                <div class="skill-progress-outer">
+                  <div class="skill-progress-inner" data-progress="95%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">LLM Fine-Tuning Setup</span>
+                  <span class="skill-percent">75%</span>
+                </div>
+                <div class="skill-progress-outer">
+                  <div class="skill-progress-inner" data-progress="75%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Deployments -->
+          <div class="glass-panel skill-card fade-up-init">
+            <div class="panel-header">
+              <span class="panel-tag">Deployment & Cloud</span>
+            </div>
+            <div class="panel-body">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Cloudflare Pages</span>
+                  <span class="skill-percent">92%</span>
+                </div>
+                <div class="skill-progress-outer">
+                  <div class="skill-progress-inner" data-progress="92%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Cloudflare Workers</span>
+                  <span class="skill-percent">88%</span>
+                </div>
+                <div class="skill-progress-outer">
+                  <div class="skill-progress-inner" data-progress="88%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Vercel</span>
+                  <span class="skill-percent">95%</span>
+                </div>
+                <div class="skill-progress-outer">
+                  <div class="skill-progress-inner" data-progress="95%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Netlify</span>
+                  <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-progress-outer">
+                  <div class="skill-progress-inner" data-progress="85%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOOLS SECTION -->
+    <section id="tools" class="section tools-section">
+      <div class="section-container">
+        <h2 class="section-title slide-left-init">Developer Toolkit</h2>
+        <div class="tools-grid">
+          <!-- VS Code -->
+          <div class="tool-card fade-up-init" data-tilt>
+            <div class="tool-icon-wrapper">
+              <svg viewBox="0 0 24 24" width="36" height="36" fill="currentColor"><path d="M23.984 6.742a.5.5 0 0 0-.256-.401L14.773.307a.5.5 0 0 0-.649.197l-3.327 5.485-6.52-4.908a.5.5 0 0 0-.68.077L.203 4.887a.5.5 0 0 0-.012.63l5.08 6.483-5.08 6.483a.5.5 0 0 0 .012.63l3.394 3.729a.5.5 0 0 0 .68.077l6.52-4.908 3.327 5.485a.5.5 0 0 0 .649.197l8.955-6.034a.5.5 0 0 0 .256-.401V7.126a.5.5 0 0 0-.001-.384zm-14.71 5.258L4.697 8.524 2.87 9.873l4.025 2.127-4.025 2.127 1.827 1.349 4.577-3.476zm6.368 5.753l-5.61-3.626 5.61-3.626v7.252z"/></svg>
+            </div>
+            <span class="tool-name">VS Code</span>
+          </div>
+
+          <!-- GitHub -->
+          <div class="tool-card fade-up-init" data-tilt>
+            <div class="tool-icon-wrapper">
+              <svg viewBox="0 0 24 24" width="36" height="36" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            </div>
+            <span class="tool-name">GitHub</span>
+          </div>
+
+          <!-- Kilo -->
+          <div class="tool-card fade-up-init" data-tilt>
+            <div class="tool-icon-wrapper">
+              <svg viewBox="0 0 24 24" width="36" height="36" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm2 13h-4v-4h4v4zm0-6h-4V5h4v4zm-6 6V9h4v6H8z"/></svg>
+            </div>
+            <span class="tool-name">Kilo.Ai</span>
+          </div>
+
+          <!-- Blackbox -->
+          <div class="tool-card fade-up-init" data-tilt>
+            <div class="tool-icon-wrapper">
+              <svg viewBox="0 0 24 24" width="36" height="36" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.111 8.889c0-.613.498-1.111 1.111-1.111s1.111.498 1.111 1.111v6.222c0 .613-.498 1.111-1.111 1.111s-1.111-.498-1.111-1.111V8.889zm-5.111 1.333c0-.613.498-1.111 1.111-1.111s1.111.498 1.111 1.111v3.556c0 .613-.498 1.111-1.111 1.111s-1.111-.498-1.111-1.111v-3.556zM5.778 12c0-.613.498-1.111 1.111-1.111.613 0 1.111.498 1.111 1.111v.889c0 .613-.498 1.111-1.111 1.111-.613 0-1.111-.498-1.111-1.111V12z"/></svg>
+            </div>
+            <span class="tool-name">Blackbox Ai</span>
+          </div>
+
+          <!-- Qodo -->
+          <div class="tool-card fade-up-init" data-tilt>
+            <div class="tool-icon-wrapper">
+              <svg viewBox="0 0 24 24" width="36" height="36" fill="currentColor"><path d="M13.983 11.078h2.119v-2.006h-2.119v2.006zm-2.817 0h2.119v-2.006h-2.119v2.006zm-2.787 0h2.119v-2.006H8.379v2.006zm-2.817 0h2.119V9.072H5.562v2.006zm-2.81 0h2.117V9.072H2.752v2.006zm14.048-2.905h2.119V6.167h-2.119v2.006zm-2.817 0h2.119V6.167h-2.119v2.006zm-2.787 0h2.119V6.167H8.379v2.006zm2.817-2.906h2.119V3.256h-2.119v2.006zm3.502 6.139h2.119V9.072h-2.119v2.006zM22.847 9.871c-.08-.017-.311-.043-.655-.043-.949 0-1.801.387-2.501.996V8.077c0-.23-.188-.418-.418-.418h-1.328v2.006h-.696V4.161c0-.23-.188-.418-.418-.418h-1.328v2.006h-.697V1.246c0-.23-.188-.418-.418-.418h-1.328v6.417h-.697V4.161c0-.23-.188-.418-.418-.418h-1.328v3.081h-.697V4.161c0-.23-.188-.418-.418-.418H8.379v3.081h-.697V4.161c0-.23-.188-.418-.418-.418H5.936v5.328H2.752V9.072c0-.23-.188-.418-.418-.418H1.006v2.424c0 3.738 2.825 6.783 6.309 6.783h9.369c3.484 0 6.309-3.045 6.309-6.783 0-.6-.078-1.183-.226-1.741-.065-.246-.226-.401-.462-.43-.105-.013-.12-.019-.138-.036z"/></svg>
+            </div>
+            <span class="tool-name">Qodo</span>
+          </div>
+
+          <!-- Cloudflare -->
+          <div class="tool-card fade-up-init" data-tilt>
+            <div class="tool-icon-wrapper">
+              <svg viewBox="0 0 24 24" width="36" height="36" fill="currentColor"><path d="M22.955 12.392a3.844 3.844 0 0 0-3.84-3.84 3.774 3.774 0 0 0-.825.093c-.636-2.585-2.953-4.524-5.74-4.524a5.86 5.86 0 0 0-5.856 5.856c-.08-.008-.16-.017-.24-.017a4.34 4.34 0 0 0-4.337 4.337c0 .193.017.382.046.568A5.786 5.786 0 0 0 .043 16.59c0 3.197 2.6 5.797 5.797 5.797h13.064c2.81 0 5.09-2.28 5.09-5.09 0-2.342-1.583-4.312-3.766-4.905h.727zm-17.115 8.196a3.998 3.998 0 0 1-3.998-3.998c0-1.464.795-2.738 1.979-3.428l.84-.49-.187-.957a2.535 2.535 0 0 1 2.502-2.502c.094 0 .19.006.284.02l.957.14.28-.923a4.056 4.056 0 0 1 4.056-4.056c2.023 0 3.707 1.487 3.997 3.486l.16.896.906.126a1.94 1.94 0 0 1 1.936 1.936c0 .093-.008.188-.023.284l-.14.957.923.28a3.29 3.29 0 0 1 3.29 3.29c0 1.815-1.477 3.29-3.29 3.29H5.84z"/></svg>
+            </div>
+            <span class="tool-name">Cloudflare</span>
+          </div>
+
+          <!-- Cursor AI -->
+          <div class="tool-card fade-up-init" data-tilt>
+            <div class="tool-icon-wrapper">
+              <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l7.07 16.97 2.51-7.39 7.39-2.51L3 3z"/></svg>
+            </div>
+            <span class="tool-name">Cursor AI</span>
+          </div>
+
+          <!-- ChatGPT -->
+          <div class="tool-card fade-up-init" data-tilt>
+            <div class="tool-icon-wrapper">
+              <svg viewBox="0 0 24 24" width="36" height="36" fill="currentColor"><path d="M21.74 11.23a4.85 4.85 0 0 0-.85-2.5 4.9 4.9 0 0 0-2.31-1.85 5 5 0 0 0-.25-2.07 4.87 4.87 0 0 0-1.46-2.02A4.92 4.92 0 0 0 14.8.96a5.04 5.04 0 0 0-2.06.21 4.85 4.85 0 0 0-3.69.1 4.87 4.87 0 0 0-2.31 1.85 4.95 4.95 0 0 0-2.27 2.1 4.87 4.87 0 0 0-.58 2.37A4.92 4.92 0 0 0 .97 9.2a4.85 4.85 0 0 0-.01 3.73 4.9 4.9 0 0 0 2.31 1.85 5.02 5.02 0 0 0 .25 2.07 4.85 4.85 0 0 0 1.46 2.02 4.92 4.92 0 0 0 2.07.83c.67.14 1.37.14 2.06-.21a4.85 4.85 0 0 0 3.69-.1 4.87 4.87 0 0 0 2.31-1.85c.67.66 1.5 1.12 2.41 1.34s1.86.13 2.74-.29a4.85 4.85 0 0 0 1.46-2.02 4.92 4.92 0 0 0-.21-4.14 4.85 4.85 0 0 0 2.87-2.9zM12 18.2a.56.56 0 0 1-.3-.08l-4.52-2.61a.57.57 0 0 1-.29-.5V9.79l2.76 1.59a.57.57 0 0 1 .29.5v3.21L12 16.27l1.86-1.07V12l2.76-1.59v3.21a.57.57 0 0 1-.29.5l-4.03 2.33a.56.56 0 0 1-.3.08zm4.82-5.46l-2.76-1.59v-3.2a.57.57 0 0 1 .29-.5l4.03-2.33a.56.56 0 0 1 .6 0l4.52 2.61a.57.57 0 0 1 .29.5v5.22L21 12.16a.57.57 0 0 1-.29-.5v-3.2l-1.86 1.07v3.21a.57.57 0 0 1-.29.5L16.82 12.74zm.76-6.49a.56.56 0 0 1-.6 0L12.96 3.92V1.31l1.86 1.07V4l2.76-1.59a.57.57 0 0 1 .6 0l4.03 2.33a.57.57 0 0 1 .29.5v4.52L19.74 8.2v-2.7a.57.57 0 0 1-.29-.5l-1.87-1.09zm-8.77 10l-2.76-1.59V8.8l1.86-1.07v3.21c0 .2.1.37.29.49l2.76 1.6V16.28l-2.15-1.29zm-5.76-7.8L7 6.45v3.21L5.14 10.7V7.5a.57.57 0 0 1-.29-.5L2.85 5.92V1.31l4.03 2.33c.18.1.29.3.29.5V5.92L3.05 4.31zm1.52-1.61L1.85 13a.57.57 0 0 1-.6-.08.57.57 0 0 1-.29-.5v-4.52l2.76-1.59A.57.57 0 0 1 4 6.79v2.7a.57.57 0 0 1 .29.5l1.86 1.07V12.16l-1.86-1.07V7.9l-1.86-1.07zm11.3 6.94l-2.76-1.59a.57.57 0 0 1-.29-.5V7.12l2.76-1.59a.57.57 0 0 1 .6 0l2.76 1.59v3.21a.57.57 0 0 1-.6.5l-2.76-1.59zm-4.32-2.5L12 9.16l-2.15-1.24v-2.5L12 6.66l2.15 1.24v2.5z"/></svg>
+            </div>
+            <span class="tool-name">ChatGPT</span>
+          </div>
+
+          <!-- Gemini -->
+          <div class="tool-card fade-up-init" data-tilt>
+            <div class="tool-icon-wrapper">
+              <svg viewBox="0 0 24 24" width="36" height="36" fill="currentColor"><path d="M12 0L14.7 9.3L24 12L14.7 14.7L12 24L9.3 14.7L0 12L9.3 9.3L12 0Z"/></svg>
+            </div>
+            <span class="tool-name">Gemini</span>
+          </div>
+
+          <!-- Claude -->
+          <div class="tool-card fade-up-init" data-tilt>
+            <div class="tool-icon-wrapper">
+              <svg viewBox="0 0 24 24" width="36" height="36" fill="currentColor"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 14.5a1.5 1.5 0 1 1-1.5-1.5 1.5 1.5 0 0 1 1.5 1.5zm.37-5.32l-.46 3.12a.5.5 0 0 1-.49.42h-.84a.5.5 0 0 1-.49-.42l-.46-3.12a1.5 1.5 0 0 1 1.34-1.68h.06a1.5 1.5 0 0 1 1.34 1.68z"/></svg>
+            </div>
+            <span class="tool-name">Claude</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section projects-section">
+      <div class="section-container">
+        <h2 class="section-title slide-left-init">Projects & Deployments</h2>
+        <div class="projects-grid">
+          
+          <!-- Project 1: AI Portfolio Builder -->
+          <div class="glass-panel project-card fade-up-init">
+            <div class="project-visual">
+              <svg viewBox="0 0 300 160" width="100%" height="100%">
+                <rect width="300" height="160" fill="#153B46" />
+                <rect x="10" y="10" width="280" height="140" rx="4" fill="#123D46" />
+                <rect x="20" y="20" width="80" height="120" rx="2" fill="rgba(230,213,191,0.1)" />
+                <line x1="110" y1="30" x2="260" y2="30" stroke="#E6D5BF" stroke-width="6" stroke-linecap="round" />
+                <line x1="110" y1="50" x2="210" y2="50" stroke="#E8B16A" stroke-width="4" stroke-linecap="round" />
+                <rect x="110" y="70" width="40" height="20" rx="2" fill="#E8B16A" />
+                <circle cx="230" cy="110" r="20" fill="none" stroke="#E6D5BF" stroke-width="2" />
+                <path d="M220 110 L240 110 M230 100 L230 120" stroke="#E6D5BF" stroke-width="2" />
+              </svg>
+            </div>
+            <div class="project-info">
+              <h3>AI Portfolio Builder</h3>
+              <p>An intelligent platform that dynamically structures, generates, and deploys custom landing portfolios using user prompts and AI-driven UI design assets.</p>
+              <div class="project-tags">
+                <span class="tag">Gemini API</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">CSS Grid</span>
+                <span class="tag">Vercel</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm magnetic-effect">
+                  <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg> Code
+                </a>
+                <a href="#" class="btn btn-primary btn-sm magnetic-effect">Live Demo</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: Seeds of Success NGO -->
+          <div class="glass-panel project-card fade-up-init">
+            <div class="project-visual">
+              <svg viewBox="0 0 300 160" width="100%" height="100%">
+                <rect width="300" height="160" fill="#153B46" />
+                <rect x="10" y="10" width="280" height="140" rx="4" fill="#123D46" />
+                <path d="M 50 130 Q 90 40 150 110 T 250 80" stroke="#E8B16A" stroke-width="3" fill="none" />
+                <circle cx="150" cy="110" r="6" fill="#E6D5BF" />
+                <circle cx="250" cy="80" r="6" fill="#E6D5BF" />
+                <circle cx="90" cy="95" r="4" fill="#E8B16A" />
+                <line x1="20" y1="25" x2="100" y2="25" stroke="#E6D5BF" stroke-width="4" />
+              </svg>
+            </div>
+            <div class="project-info">
+              <h3>Seeds of Success NGO</h3>
+              <p>A full-featured NGO management platform that facilitates secure online donations, volunteer portals, and administrative dashboards.</p>
+              <div class="project-tags">
+                <span class="tag">React</span>
+                <span class="tag">MongoDB</span>
+                <span class="tag">Express</span>
+                <span class="tag">Cloudflare</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm magnetic-effect">
+                  <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg> Code
+                </a>
+                <a href="#" class="btn btn-primary btn-sm magnetic-effect">Live Demo</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: CloudCast Weather App -->
+          <div class="glass-panel project-card fade-up-init">
+            <div class="project-visual">
+              <svg viewBox="0 0 300 160" width="100%" height="100%">
+                <rect width="300" height="160" fill="#153B46" />
+                <rect x="10" y="10" width="280" height="140" rx="4" fill="#123D46" />
+                <circle cx="150" cy="65" r="24" fill="#E8B16A" />
+                <path d="M120 90 A20 20 0 0 1 150 70 A25 25 0 0 1 190 80 A20 20 0 0 1 180 110 L130 110 A15 15 0 0 1 120 90 Z" fill="#E6D5BF" opacity="0.9" />
+              </svg>
+            </div>
+            <div class="project-info">
+              <h3>CloudCast Weather App</h3>
+              <p>A smart weather dashboard utilizing geolocations to deliver hyper-local forecasting metrics, radar displays, and weather alerts.</p>
+              <div class="project-tags">
+                <span class="tag">JavaScript</span>
+                <span class="tag">Weather API</span>
+                <span class="tag">Netlify</span>
+                <span class="tag">CSS variables</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm magnetic-effect">
+                  <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg> Code
+                </a>
+                <a href="#" class="btn btn-primary btn-sm magnetic-effect">Live Demo</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4: Digital Clock -->
+          <div class="glass-panel project-card fade-up-init">
+            <div class="project-visual">
+              <svg viewBox="0 0 300 160" width="100%" height="100%">
+                <rect width="300" height="160" fill="#153B46" />
+                <rect x="10" y="10" width="280" height="140" rx="4" fill="#123D46" />
+                <text x="150" y="90" font-family="monospace" font-size="36" font-weight="bold" fill="#E8B16A" text-anchor="middle" filter="url(#robot-glow)">13:47:09</text>
+                <text x="150" y="120" font-family="sans-serif" font-size="12" fill="#E6D5BF" text-anchor="middle">SYSTEM TIME</text>
+              </svg>
+            </div>
+            <div class="project-info">
+              <h3>Digital Clock</h3>
+              <p>Minimalist futuristic digital clock widget styled with customized glow states, alarm logs, and time-zone conversions.</p>
+              <div class="project-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS Grid</span>
+                <span class="tag">ES6 JavaScript</span>
+                <span class="tag">Local Storage</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm magnetic-effect">
+                  <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg> Code
+                </a>
+                <a href="#" class="btn btn-primary btn-sm magnetic-effect">Live Demo</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5: Bus Tracking System -->
+          <div class="glass-panel project-card fade-up-init">
+            <div class="project-visual">
+              <svg viewBox="0 0 300 160" width="100%" height="100%">
+                <rect width="300" height="160" fill="#153B46" />
+                <rect x="10" y="10" width="280" height="140" rx="4" fill="#123D46" />
+                <path d="M 20 80 L 80 40 L 150 120 L 220 50 L 280 90" stroke="#E6D5BF" stroke-width="2" fill="none" stroke-dasharray="4" />
+                <circle cx="150" cy="120" r="8" fill="#E8B16A" />
+                <circle cx="220" cy="50" r="4" fill="#E6D5BF" />
+                <rect x="135" y="102" width="30" height="10" fill="#123D46" rx="2" stroke="#E8B16A" />
+              </svg>
+            </div>
+            <div class="project-info">
+              <h3>Bus Tracking System</h3>
+              <p>A real-time transit tracker providing continuous location telemetry updates, route predictions, and interactive route rendering maps.</p>
+              <div class="project-tags">
+                <span class="tag">Geolocation API</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">Express</span>
+                <span class="tag">Cloudflare Pages</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm magnetic-effect">
+                  <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg> Code
+                </a>
+                <a href="#" class="btn btn-primary btn-sm magnetic-effect">Live Demo</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 6: Restaurant Website -->
+          <div class="glass-panel project-card fade-up-init">
+            <div class="project-visual">
+              <svg viewBox="0 0 300 160" width="100%" height="100%">
+                <rect width="300" height="160" fill="#153B46" />
+                <rect x="10" y="10" width="280" height="140" rx="4" fill="#123D46" />
+                <circle cx="150" cy="80" r="30" fill="none" stroke="#E6D5BF" stroke-width="2" />
+                <circle cx="150" cy="80" r="24" fill="#E8B16A" />
+                <line x1="120" y1="80" x2="180" y2="80" stroke="#123D46" stroke-width="2" />
+                <line x1="150" y1="50" x2="150" y2="110" stroke="#123D46" stroke-width="2" />
+              </svg>
+            </div>
+            <div class="project-info">
+              <h3>Restaurant Website</h3>
+              <p>E-menu reservation and interactive booking system with sleek food showcase layouts, menu filtering, and custom transitions.</p>
+              <div class="project-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS Grid</span>
+                <span class="tag">Vanilla JS</span>
+                <span class="tag">Github Pages</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm magnetic-effect">
+                  <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg> Code
+                </a>
+                <a href="#" class="btn btn-primary btn-sm magnetic-effect">Live Demo</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 7: Travel Website -->
+          <div class="glass-panel project-card fade-up-init">
+            <div class="project-visual">
+              <svg viewBox="0 0 300 160" width="100%" height="100%">
+                <rect width="300" height="160" fill="#153B46" />
+                <rect x="10" y="10" width="280" height="140" rx="4" fill="#123D46" />
+                <polygon points="60,120 100,50 140,120" fill="rgba(230,213,191,0.2)" stroke="#E6D5BF" stroke-width="2" />
+                <polygon points="120,120 170,30 220,120" fill="rgba(232,177,106,0.3)" stroke="#E8B16A" stroke-width="2" />
+                <circle cx="230" cy="50" r="12" fill="#E6D5BF" />
+              </svg>
+            </div>
+            <div class="project-info">
+              <h3>Travel Website</h3>
+              <p>Immersive destination scouting and booking portal featuring interactive geographical maps, itineraries, and custom animations.</p>
+              <div class="project-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS Grid</span>
+                <span class="tag">Intersection Observer</span>
+                <span class="tag">Netlify</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm magnetic-effect">
+                  <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg> Code
+                </a>
+                <a href="#" class="btn btn-primary btn-sm magnetic-effect">Live Demo</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 8: Memory Game -->
+          <div class="glass-panel project-card fade-up-init">
+            <div class="project-visual">
+              <svg viewBox="0 0 300 160" width="100%" height="100%">
+                <rect width="300" height="160" fill="#153B46" />
+                <rect x="10" y="10" width="280" height="140" rx="4" fill="#123D46" />
+                <rect x="40" y="30" width="40" height="40" rx="4" fill="#E8B16A" />
+                <rect x="100" y="30" width="40" height="40" rx="4" fill="rgba(230,213,191,0.15)" stroke="#E6D5BF" stroke-width="2" />
+                <rect x="160" y="30" width="40" height="40" rx="4" fill="rgba(230,213,191,0.15)" stroke="#E6D5BF" stroke-width="2" />
+                <rect x="220" y="30" width="40" height="40" rx="4" fill="#E8B16A" />
+                <rect x="40" y="90" width="40" height="40" rx="4" fill="rgba(230,213,191,0.15)" stroke="#E6D5BF" stroke-width="2" />
+                <rect x="100" y="90" width="40" height="40" rx="4" fill="#E8B16A" />
+                <rect x="160" y="90" width="40" height="40" rx="4" fill="#E8B16A" />
+                <rect x="220" y="90" width="40" height="40" rx="4" fill="rgba(230,213,191,0.15)" stroke="#E6D5BF" stroke-width="2" />
+              </svg>
+            </div>
+            <div class="project-info">
+              <h3>Memory Game</h3>
+              <p>Card matching game built with modular theme configurations, custom animations, scores, and tracking statistics.</p>
+              <div class="project-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS Grid</span>
+                <span class="tag">Vanilla JS</span>
+                <span class="tag">GitHub Pages</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm magnetic-effect">
+                  <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg> Code
+                </a>
+                <a href="#" class="btn btn-primary btn-sm magnetic-effect">Live Demo</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES SECTION -->
+    <section id="certificates" class="section certificates-section">
+      <div class="section-container">
+        <h2 class="section-title slide-left-init">Certificates & Credentials</h2>
+        <div class="carousel-outer fade-up-init">
+          <div class="carousel-track" id="certificates-track">
+            <!-- Cert 1 -->
+            <div class="glass-panel certificate-card">
+              <div class="cert-header">
+                <span class="cert-issuer">ISSUER: COURSERA / IBM</span>
+                <span class="cert-date">June 2025</span>
+              </div>
+              <div class="cert-media">
+                <svg viewBox="0 0 120 120" width="80" height="80">
+                  <circle cx="60" cy="60" r="50" fill="none" stroke="#E8B16A" stroke-width="2" />
+                  <circle cx="60" cy="60" r="42" fill="none" stroke="#E6D5BF" stroke-width="1" stroke-dasharray="4" />
+                  <path d="M45,60 L55,70 L75,45" stroke="#E8B16A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+                </svg>
+              </div>
+              <h3>AI & Deep Learning Professional Certificate</h3>
+              <p>Comprehensive training on artificial neural networks, deep learning models, optimization protocols, and tensor management solutions.</p>
+              <a href="#" class="btn btn-secondary btn-sm cert-btn">View Credential</a>
+            </div>
+
+            <!-- Cert 2 -->
+            <div class="glass-panel certificate-card">
+              <div class="cert-header">
+                <span class="cert-issuer">ISSUER: GOOGLE CLOUD</span>
+                <span class="cert-date">April 2025</span>
+              </div>
+              <div class="cert-media">
+                <svg viewBox="0 0 120 120" width="80" height="80">
+                  <polygon points="60,20 100,45 100,90 60,110 20,90 20,45" fill="none" stroke="#E6D5BF" stroke-width="2" />
+                  <circle cx="60" cy="65" r="20" fill="none" stroke="#E8B16A" stroke-width="2" />
+                  <line x1="60" y1="20" x2="60" y2="45" stroke="#E6D5BF" stroke-width="2" />
+                </svg>
+              </div>
+              <h3>Cloud Architect Certification</h3>
+              <p>Validated skills in designing, developing, and managing robust, secure, scalable, and highly available Google Cloud architectures.</p>
+              <a href="#" class="btn btn-secondary btn-sm cert-btn">View Credential</a>
+            </div>
+
+            <!-- Cert 3 -->
+            <div class="glass-panel certificate-card">
+              <div class="cert-header">
+                <span class="cert-issuer">ISSUER: FREECODECAMP</span>
+                <span class="cert-date">January 2025</span>
+              </div>
+              <div class="cert-media">
+                <svg viewBox="0 0 120 120" width="80" height="80">
+                  <rect x="25" y="25" width="70" height="70" rx="8" fill="none" stroke="#E8B16A" stroke-width="2" />
+                  <text x="60" y="66" font-family="monospace" font-size="20" font-weight="bold" fill="#E6D5BF" text-anchor="middle">&lt;/&gt;</text>
+                </svg>
+              </div>
+              <h3>Full Stack Developer Certificate</h3>
+              <p>1200+ hours of curriculum covering advanced layout configurations, back-end node environments, API integrations, and database architectures.</p>
+              <a href="#" class="btn btn-secondary btn-sm cert-btn">View Credential</a>
+            </div>
+          </div>
+          
+          <div class="carousel-nav">
+            <button class="carousel-nav-btn prev-btn" id="cert-prev" aria-label="Previous Certificate">&larr;</button>
+            <button class="carousel-nav-btn next-btn" id="cert-next" aria-label="Next Certificate">&rarr;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience" class="section experience-section">
+      <div class="section-container">
+        <h2 class="section-title slide-left-init">Professional Experience</h2>
+        
+        <div class="timeline-container">
+          
+          <!-- Experience item 1 -->
+          <div class="timeline-item slide-left-init">
+            <div class="timeline-marker">
+              <div class="marker-dot"></div>
+            </div>
+            <div class="glass-panel timeline-content">
+              <div class="timeline-header">
+                <span class="timeline-date">01/2026 - PRESENT</span>
+                <span class="timeline-role">AI WEB DEV INTERN</span>
+              </div>
+              <h3>AI Web Development Intern</h3>
+              <p class="company-tag">FutureTech Solutions</p>
+              <p>Designing custom landing page experiences, integrating speech synthesis widgets, building serverless edge APIs on Cloudflare Workers, and connecting OpenAI API embeddings for automated semantic layouts.</p>
+            </div>
+          </div>
+
+          <!-- Experience item 2 -->
+          <div class="timeline-item slide-right-init">
+            <div class="timeline-marker">
+              <div class="marker-dot"></div>
+            </div>
+            <div class="glass-panel timeline-content">
+              <div class="timeline-header">
+                <span class="timeline-date">06/2025 - 12/2025</span>
+                <span class="timeline-role">FRONTEND INTERN</span>
+              </div>
+              <h3>Frontend Development Intern</h3>
+              <p class="company-tag">PixelCrafters Agency</p>
+              <p>Crafted interactive UI/UX components using CSS Variables, animations, custom layout modules. Handled SEO audits achieving 100/100 performance marks, optimizing images and implementing lazy-load mechanisms.</p>
+            </div>
+          </div>
+
+          <!-- Future Milestones -->
+          <div class="timeline-item slide-left-init future-milestone">
+            <div class="timeline-marker">
+              <div class="marker-dot future"></div>
+            </div>
+            <div class="glass-panel timeline-content">
+              <div class="timeline-header">
+                <span class="timeline-date">FUTURE EPOCH</span>
+                <span class="timeline-role">GOAL // FULL STACK</span>
+              </div>
+              <h3>Future Milestones</h3>
+              <p class="company-tag">Next-Gen AI Systems</p>
+              <p>Advancing into custom LLM training frameworks, orchestrating decentralized Kubernetes applications, and designing browser-based WebGPU visual experiences.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section contact-section">
+      <div class="section-container">
+        <h2 class="section-title slide-left-init">Get In Touch</h2>
+        <div class="contact-grid">
+          
+          <!-- Contact Panel Form -->
+          <div class="glass-panel contact-form-panel fade-up-init">
+            <div class="panel-header">
+              <span class="panel-tag">Send Message</span>
+            </div>
+            <div class="panel-body">
+              <form id="contact-form" novalidate>
+                <div class="form-group">
+                  <label for="form-name">Name *</label>
+                  <input type="text" id="form-name" required placeholder="Enter name...">
+                  <span class="form-error-msg" id="name-error">Name entry required.</span>
+                </div>
+                <div class="form-group">
+                  <label for="form-email">Email *</label>
+                  <input type="email" id="form-email" required placeholder="Enter email...">
+                  <span class="form-error-msg" id="email-error">Enter a valid email address.</span>
+                </div>
+                <div class="form-group">
+                  <label for="form-msg">Message *</label>
+                  <textarea id="form-msg" rows="5" required placeholder="Enter your message..."></textarea>
+                  <span class="form-error-msg" id="msg-error">Message content required.</span>
+                </div>
+                
+                <button type="submit" class="btn btn-primary magnetic-effect ripple-effect" id="form-submit-btn">
+                  Send Message
+                </button>
+                <div class="form-status-msg" id="form-status"></div>
+              </form>
+            </div>
+          </div>
+
+          <!-- Contact Details Info -->
+          <div class="glass-panel contact-info-panel slide-right-init">
+            <div class="panel-header">
+              <span class="panel-tag">Contact Metrics</span>
+            </div>
+            <div class="panel-body">
+              <h3>Connect Directly</h3>
+              
+              <div class="info-block">
+                <span class="info-label">LOCATION</span>
+                <span class="info-val">Tamil Nadu, India</span>
+              </div>
+              
+              <div class="info-block">
+                <span class="info-label">EMAIL</span>
+                <span class="info-val"><a href="mailto:bdharan.dev@gmail.com">bdharan.dev@gmail.com</a></span>
+              </div>
+
+              <div class="info-block">
+                <span class="info-label">GITHUB</span>
+                <span class="info-val"><a href="https://github.com" target="_blank" rel="noopener noreferrer">github.com/baranidharan</a></span>
+              </div>
+
+              <div class="info-block">
+                <span class="info-label">LINKEDIN</span>
+                <span class="info-val"><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">linkedin.com/in/baranidharan</a></span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- OS FOOTER -->
+  <footer class="os-footer font-mono">
+    <div class="footer-container">
+      <p class="footer-copyright">
+        © 2026 Baranidharan S. Crafted with <span class="pulsing-heart">♥</span> and modern AI design.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
